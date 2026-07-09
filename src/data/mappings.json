@@ -1,0 +1,96 @@
+{
+  "categories": {
+    "Reconnaissance": {
+      "description": "Attempt to gather information about the target.",
+      "severity": "Low",
+      "mitigation": "Disable unnecessary services, use firewalls to block port scanning."
+    },
+    "Brute Force": {
+      "description": "Repeated attempts to guess credentials.",
+      "severity": "Medium",
+      "mitigation": "Implement account lockout policies, use strong passwords, enforce MFA."
+    },
+    "Web Attack": {
+      "description": "Exploitation of web vulnerabilities.",
+      "severity": "High",
+      "mitigation": "Use WAF, sanitize inputs."
+    },
+    "DoS": {
+      "description": "Denial of Service attempt.",
+      "severity": "Critical",
+      "mitigation": "Rate limiting, SYN cookies."
+    }
+  },
+  "rules": [
+    {
+      "sid": "1000001",
+      "name": "NMAP TCP Scan Detected",
+      "category": "Reconnaissance",
+      "tool": "Nmap",
+      "method": "Nmap Scan"
+    },
+    {
+      "sid": "1000002",
+      "name": "SQL Injection Attempt",
+      "category": "Web Attack",
+      "tool": "Sqlmap",
+      "method": "SQL Injection"
+    },
+    {
+      "sid": "1000003",
+      "name": "Cross Site Scripting Attempt",
+      "category": "Web Attack",
+      "tool": "Nikto",
+      "method": "Cross Site Scripting"
+    },
+    {
+      "sid": "1000004",
+      "name": "SSH Brute Force Attempt",
+      "category": "Brute Force",
+      "tool": "Hydra",
+      "method": "SSH Brute Force"
+    },
+    {
+      "sid": "1000005",
+      "name": "TCP SYN Flood Detected",
+      "category": "DoS",
+      "tool": "Hping3",
+      "method": "TCP SYN Flood"
+    },
+    {
+      "sid": "1000006",
+      "name": "FTP Anonymous Login Attempt",
+      "category": "Reconnaissance",
+      "tool": "Nmap",
+      "method": "FTP Login"
+    },
+    {
+      "sid": "1000007",
+      "name": "DNS Zone Transfer Attempt",
+      "category": "Reconnaissance",
+      "tool": "Dig",
+      "method": "DNS Zone Transfer"
+    },
+    {
+      "sid": "1000008",
+      "name": "Directory Traversal Attempt",
+      "category": "Web Attack",
+      "tool": "Dirsearch",
+      "method": "Directory Traversal"
+    },
+    {
+      "sid": "1000009",
+      "name": "ICMP Ping Sweep Detected",
+      "category": "Reconnaissance",
+      "tool": "Nmap",
+      "method": "Ping Sweep"
+    },
+    {
+      "sid": "1000010",
+      "name": "HTTP Login Brute Force",
+      "category": "Brute Force",
+      "tool": "Hydra",
+      "method": "HTTP Brute Force"
+    }
+  ]
+}

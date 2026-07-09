@@ -1,0 +1,310 @@
+Scenario_ID,Timestamp,Attack_Category
+SC001,2026-07-02 10:00:01,Reconnaissance
+SC002,2026-07-02 10:01:15,Web Attack
+SC003,2026-07-02 10:02:40,Web Attack
+SC004,2026-07-02 10:03:50,Brute Force
+SC005,2026-07-02 10:05:10,DoS
+SC006,2026-07-02 10:06:11,Reconnaissance
+SC007,2026-07-02 10:07:20,Reconnaissance
+SC008,2026-07-02 10:08:30,Web Attack
+SC009,2026-07-02 10:09:40,Reconnaissance
+SC010,2026-07-02 10:10:50,Brute ForceID-001,Attack,Information Disclosure,Directory Bruteforce,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:00
+ID-002,Attack,Information Disclosure,Directory Bruteforce,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:00
+ID-003,Attack,Information Disclosure,Directory Bruteforce,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:00
+ID-004,Attack,Information Disclosure,Directory Bruteforce,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:00
+ID-005,Attack,Information Disclosure,Directory Bruteforce,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:00
+ID-006,Attack,Information Disclosure,Subdomain Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:00
+ID-007,Attack,Information Disclosure,Subdomain Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:00
+ID-008,Attack,Information Disclosure,Subdomain Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:00
+ID-009,Attack,Information Disclosure,Subdomain Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:00
+ID-010,Attack,Information Disclosure,Subdomain Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:00
+ID-011,Attack,Information Disclosure,Vhost Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:00
+ID-012,Attack,Information Disclosure,Vhost Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:00
+ID-013,Attack,Information Disclosure,Vhost Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:00
+ID-014,Attack,Information Disclosure,Vhost Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:00
+ID-015,Attack,Information Disclosure,Vhost Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:00
+ID-016,Attack,Information Disclosure,File Extension Search,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:00
+ID-017,Attack,Information Disclosure,File Extension Search,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:00
+ID-018,Attack,Information Disclosure,File Extension Search,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:00
+ID-019,Attack,Information Disclosure,File Extension Search,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:00
+ID-020,Attack,Information Disclosure,File Extension Search,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:00
+BF-001,Attack,Brute Force,SSH Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:00
+BF-002,Attack,Brute Force,SSH Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:00
+BF-003,Attack,Brute Force,SSH Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:00
+BF-004,Attack,Brute Force,SSH Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:00
+BF-005,Attack,Brute Force,SSH Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:00
+BF-006,Attack,Brute Force,FTP Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:01
+BF-007,Attack,Brute Force,FTP Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:01
+BF-008,Attack,Brute Force,FTP Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:01
+BF-009,Attack,Brute Force,FTP Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:01
+BF-010,Attack,Brute Force,FTP Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:01
+BF-011,Attack,Brute Force,Web Login Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:01
+BF-012,Attack,Brute Force,Web Login Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:01
+BF-013,Attack,Brute Force,Web Login Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:01
+BF-014,Attack,Brute Force,Web Login Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:01
+BF-015,Attack,Brute Force,Web Login Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:01
+BF-016,Attack,Brute Force,Database Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:01
+BF-017,Attack,Brute Force,Database Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:01
+BF-018,Attack,Brute Force,Database Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:01
+BF-019,Attack,Brute Force,Database Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:01
+BF-020,Attack,Brute Force,Database Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:01
+SV-001,Attack,System Vulnerability,TCP SYN Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:01
+SV-002,Attack,System Vulnerability,TCP SYN Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:01
+SV-003,Attack,System Vulnerability,TCP SYN Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:01
+SV-004,Attack,System Vulnerability,TCP SYN Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:01
+SV-005,Attack,System Vulnerability,TCP SYN Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:01
+SV-006,Attack,System Vulnerability,UDP Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:01
+SV-007,Attack,System Vulnerability,UDP Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:01
+SV-008,Attack,System Vulnerability,UDP Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:01
+SV-009,Attack,System Vulnerability,UDP Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:01
+SV-010,Attack,System Vulnerability,UDP Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:01
+SV-011,Attack,System Vulnerability,Version Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:01
+SV-012,Attack,System Vulnerability,Version Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:01
+SV-013,Attack,System Vulnerability,Version Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:01
+SV-014,Attack,System Vulnerability,Version Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:01
+SV-015,Attack,System Vulnerability,Version Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:01
+SV-016,Attack,System Vulnerability,OS Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:01
+SV-017,Attack,System Vulnerability,OS Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:01
+SV-018,Attack,System Vulnerability,OS Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:01
+SV-019,Attack,System Vulnerability,OS Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:01
+SV-020,Attack,System Vulnerability,OS Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:01
+EA-001,Attack,Exploit Attempt,Reverse Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:01
+EA-002,Attack,Exploit Attempt,Reverse Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:01
+EA-003,Attack,Exploit Attempt,Reverse Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:01
+EA-004,Attack,Exploit Attempt,Reverse Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:01
+EA-005,Attack,Exploit Attempt,Reverse Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:01
+EA-006,Attack,Exploit Attempt,Bind Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:01
+EA-007,Attack,Exploit Attempt,Bind Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:01
+EA-008,Attack,Exploit Attempt,Bind Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:01
+EA-009,Attack,Exploit Attempt,Bind Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:01
+EA-010,Attack,Exploit Attempt,Bind Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:01
+EA-011,Attack,Exploit Attempt,Privilege Escalation,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:01
+EA-012,Attack,Exploit Attempt,Privilege Escalation,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:01
+EA-013,Attack,Exploit Attempt,Privilege Escalation,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:01
+EA-014,Attack,Exploit Attempt,Privilege Escalation,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:01
+EA-015,Attack,Exploit Attempt,Privilege Escalation,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:01
+EA-016,Attack,Exploit Attempt,Web App Exploit,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:01
+EA-017,Attack,Exploit Attempt,Web App Exploit,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:01
+EA-018,Attack,Exploit Attempt,Web App Exploit,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:01
+EA-019,Attack,Exploit Attempt,Web App Exploit,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:01
+EA-020,Attack,Exploit Attempt,Web App Exploit,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:01
+NT-001,Normal,Normal Traffic,Browser Navigation,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:01
+NT-002,Normal,Normal Traffic,Browser Navigation,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:01
+NT-003,Normal,Normal Traffic,Browser Navigation,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:01
+NT-004,Normal,Normal Traffic,Browser Navigation,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:01
+NT-005,Normal,Normal Traffic,Browser Navigation,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:01
+NT-006,Normal,Normal Traffic,SSH Session,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:01
+NT-007,Normal,Normal Traffic,SSH Session,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:01
+NT-008,Normal,Normal Traffic,SSH Session,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:01
+NT-009,Normal,Normal Traffic,SSH Session,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:01
+NT-010,Normal,Normal Traffic,SSH Session,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:01
+NT-011,Normal,Normal Traffic,FTP File Transfer,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:01
+NT-012,Normal,Normal Traffic,FTP File Transfer,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:01
+NT-013,Normal,Normal Traffic,FTP File Transfer,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:01
+NT-014,Normal,Normal Traffic,FTP File Transfer,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:02
+NT-015,Normal,Normal Traffic,FTP File Transfer,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:02
+NT-016,Normal,Normal Traffic,ICMP Ping,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:02
+NT-017,Normal,Normal Traffic,ICMP Ping,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:02
+NT-018,Normal,Normal Traffic,ICMP Ping,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:02
+NT-019,Normal,Normal Traffic,ICMP Ping,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:02
+NT-020,Normal,Normal Traffic,ICMP Ping,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:02
+ID-001,Attack,Information Disclosure,Directory Bruteforce,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:22
+ID-002,Attack,Information Disclosure,Directory Bruteforce,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:22
+ID-003,Attack,Information Disclosure,Directory Bruteforce,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:22
+ID-004,Attack,Information Disclosure,Directory Bruteforce,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:22
+ID-005,Attack,Information Disclosure,Directory Bruteforce,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:22
+ID-006,Attack,Information Disclosure,Subdomain Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:22
+ID-007,Attack,Information Disclosure,Subdomain Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:22
+ID-008,Attack,Information Disclosure,Subdomain Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:22
+ID-009,Attack,Information Disclosure,Subdomain Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:22
+ID-010,Attack,Information Disclosure,Subdomain Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:22
+ID-011,Attack,Information Disclosure,Vhost Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:22
+ID-012,Attack,Information Disclosure,Vhost Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:22
+ID-013,Attack,Information Disclosure,Vhost Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:22
+ID-014,Attack,Information Disclosure,Vhost Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:22
+ID-015,Attack,Information Disclosure,Vhost Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:22
+ID-016,Attack,Information Disclosure,File Extension Search,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:22
+ID-017,Attack,Information Disclosure,File Extension Search,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:22
+ID-018,Attack,Information Disclosure,File Extension Search,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:22
+ID-019,Attack,Information Disclosure,File Extension Search,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:22
+ID-020,Attack,Information Disclosure,File Extension Search,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:22
+BF-001,Attack,Brute Force,SSH Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:22
+BF-002,Attack,Brute Force,SSH Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:22
+BF-003,Attack,Brute Force,SSH Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:22
+BF-004,Attack,Brute Force,SSH Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:22
+BF-005,Attack,Brute Force,SSH Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:22
+BF-006,Attack,Brute Force,FTP Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:22
+BF-007,Attack,Brute Force,FTP Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:22
+BF-008,Attack,Brute Force,FTP Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:22
+BF-009,Attack,Brute Force,FTP Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:22
+BF-010,Attack,Brute Force,FTP Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:22
+BF-011,Attack,Brute Force,Web Login Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:22
+BF-012,Attack,Brute Force,Web Login Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:22
+BF-013,Attack,Brute Force,Web Login Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:22
+BF-014,Attack,Brute Force,Web Login Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:22
+BF-015,Attack,Brute Force,Web Login Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:22
+BF-016,Attack,Brute Force,Database Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:22
+BF-017,Attack,Brute Force,Database Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:22
+BF-018,Attack,Brute Force,Database Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:22
+BF-019,Attack,Brute Force,Database Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:22
+BF-020,Attack,Brute Force,Database Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:22
+SV-001,Attack,System Vulnerability,TCP SYN Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:22
+SV-002,Attack,System Vulnerability,TCP SYN Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:22
+SV-003,Attack,System Vulnerability,TCP SYN Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:22
+SV-004,Attack,System Vulnerability,TCP SYN Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:22
+SV-005,Attack,System Vulnerability,TCP SYN Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:22
+SV-006,Attack,System Vulnerability,UDP Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:22
+SV-007,Attack,System Vulnerability,UDP Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:22
+SV-008,Attack,System Vulnerability,UDP Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:22
+SV-009,Attack,System Vulnerability,UDP Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:23
+SV-010,Attack,System Vulnerability,UDP Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:23
+SV-011,Attack,System Vulnerability,Version Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:23
+SV-012,Attack,System Vulnerability,Version Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:23
+SV-013,Attack,System Vulnerability,Version Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:23
+SV-014,Attack,System Vulnerability,Version Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:23
+SV-015,Attack,System Vulnerability,Version Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:23
+SV-016,Attack,System Vulnerability,OS Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:23
+SV-017,Attack,System Vulnerability,OS Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:23
+SV-018,Attack,System Vulnerability,OS Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:23
+SV-019,Attack,System Vulnerability,OS Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:23
+SV-020,Attack,System Vulnerability,OS Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:23
+EA-001,Attack,Exploit Attempt,Reverse Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:23
+EA-002,Attack,Exploit Attempt,Reverse Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:23
+EA-003,Attack,Exploit Attempt,Reverse Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:23
+EA-004,Attack,Exploit Attempt,Reverse Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:23
+EA-005,Attack,Exploit Attempt,Reverse Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:23
+EA-006,Attack,Exploit Attempt,Bind Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:23
+EA-007,Attack,Exploit Attempt,Bind Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:23
+EA-008,Attack,Exploit Attempt,Bind Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:23
+EA-009,Attack,Exploit Attempt,Bind Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:23
+EA-010,Attack,Exploit Attempt,Bind Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:23
+EA-011,Attack,Exploit Attempt,Privilege Escalation,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:23
+EA-012,Attack,Exploit Attempt,Privilege Escalation,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:23
+EA-013,Attack,Exploit Attempt,Privilege Escalation,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:23
+EA-014,Attack,Exploit Attempt,Privilege Escalation,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:23
+EA-015,Attack,Exploit Attempt,Privilege Escalation,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:23
+EA-016,Attack,Exploit Attempt,Web App Exploit,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:23
+EA-017,Attack,Exploit Attempt,Web App Exploit,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:23
+EA-018,Attack,Exploit Attempt,Web App Exploit,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:23
+EA-019,Attack,Exploit Attempt,Web App Exploit,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:23
+EA-020,Attack,Exploit Attempt,Web App Exploit,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:23
+NT-001,Normal,Normal Traffic,Browser Navigation,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:23
+NT-002,Normal,Normal Traffic,Browser Navigation,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:23
+NT-003,Normal,Normal Traffic,Browser Navigation,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:23
+NT-004,Normal,Normal Traffic,Browser Navigation,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:23
+NT-005,Normal,Normal Traffic,Browser Navigation,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:23
+NT-006,Normal,Normal Traffic,SSH Session,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:23
+NT-007,Normal,Normal Traffic,SSH Session,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:23
+NT-008,Normal,Normal Traffic,SSH Session,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:23
+NT-009,Normal,Normal Traffic,SSH Session,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:23
+NT-010,Normal,Normal Traffic,SSH Session,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:23
+NT-011,Normal,Normal Traffic,FTP File Transfer,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:23
+NT-012,Normal,Normal Traffic,FTP File Transfer,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:23
+NT-013,Normal,Normal Traffic,FTP File Transfer,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:23
+NT-014,Normal,Normal Traffic,FTP File Transfer,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:23
+NT-015,Normal,Normal Traffic,FTP File Transfer,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:23
+NT-016,Normal,Normal Traffic,ICMP Ping,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:23
+NT-017,Normal,Normal Traffic,ICMP Ping,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:23
+NT-018,Normal,Normal Traffic,ICMP Ping,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:23
+NT-019,Normal,Normal Traffic,ICMP Ping,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:23
+NT-020,Normal,Normal Traffic,ICMP Ping,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:23
+ID-001,Attack,Information Disclosure,Directory Bruteforce,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:45
+ID-002,Attack,Information Disclosure,Directory Bruteforce,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:45
+ID-003,Attack,Information Disclosure,Directory Bruteforce,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:45
+ID-004,Attack,Information Disclosure,Directory Bruteforce,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:45
+ID-005,Attack,Information Disclosure,Directory Bruteforce,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:45
+ID-006,Attack,Information Disclosure,Subdomain Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:45
+ID-007,Attack,Information Disclosure,Subdomain Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:45
+ID-008,Attack,Information Disclosure,Subdomain Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:45
+ID-009,Attack,Information Disclosure,Subdomain Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:45
+ID-010,Attack,Information Disclosure,Subdomain Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:45
+ID-011,Attack,Information Disclosure,Vhost Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:45
+ID-012,Attack,Information Disclosure,Vhost Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:45
+ID-013,Attack,Information Disclosure,Vhost Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:45
+ID-014,Attack,Information Disclosure,Vhost Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:45
+ID-015,Attack,Information Disclosure,Vhost Enumeration,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:45
+ID-016,Attack,Information Disclosure,File Extension Search,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:45
+ID-017,Attack,Information Disclosure,File Extension Search,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:45
+ID-018,Attack,Information Disclosure,File Extension Search,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:45
+ID-019,Attack,Information Disclosure,File Extension Search,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:45
+ID-020,Attack,Information Disclosure,File Extension Search,192.168.1.20,Gobuster,True Positive,2026-07-09 01:00:45
+BF-001,Attack,Brute Force,SSH Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:45
+BF-002,Attack,Brute Force,SSH Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:46
+BF-003,Attack,Brute Force,SSH Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:46
+BF-004,Attack,Brute Force,SSH Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:46
+BF-005,Attack,Brute Force,SSH Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:46
+BF-006,Attack,Brute Force,FTP Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:46
+BF-007,Attack,Brute Force,FTP Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:46
+BF-008,Attack,Brute Force,FTP Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:46
+BF-009,Attack,Brute Force,FTP Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:46
+BF-010,Attack,Brute Force,FTP Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:46
+BF-011,Attack,Brute Force,Web Login Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:46
+BF-012,Attack,Brute Force,Web Login Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:46
+BF-013,Attack,Brute Force,Web Login Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:46
+BF-014,Attack,Brute Force,Web Login Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:46
+BF-015,Attack,Brute Force,Web Login Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:46
+BF-016,Attack,Brute Force,Database Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:46
+BF-017,Attack,Brute Force,Database Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:46
+BF-018,Attack,Brute Force,Database Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:46
+BF-019,Attack,Brute Force,Database Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:46
+BF-020,Attack,Brute Force,Database Bruteforce,192.168.1.20,Hydra,True Positive,2026-07-09 01:00:46
+SV-001,Attack,System Vulnerability,TCP SYN Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:46
+SV-002,Attack,System Vulnerability,TCP SYN Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:46
+SV-003,Attack,System Vulnerability,TCP SYN Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:46
+SV-004,Attack,System Vulnerability,TCP SYN Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:46
+SV-005,Attack,System Vulnerability,TCP SYN Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:46
+SV-006,Attack,System Vulnerability,UDP Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:46
+SV-007,Attack,System Vulnerability,UDP Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:46
+SV-008,Attack,System Vulnerability,UDP Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:46
+SV-009,Attack,System Vulnerability,UDP Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:46
+SV-010,Attack,System Vulnerability,UDP Scan,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:46
+SV-011,Attack,System Vulnerability,Version Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:46
+SV-012,Attack,System Vulnerability,Version Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:46
+SV-013,Attack,System Vulnerability,Version Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:46
+SV-014,Attack,System Vulnerability,Version Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:46
+SV-015,Attack,System Vulnerability,Version Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:46
+SV-016,Attack,System Vulnerability,OS Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:46
+SV-017,Attack,System Vulnerability,OS Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:46
+SV-018,Attack,System Vulnerability,OS Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:46
+SV-019,Attack,System Vulnerability,OS Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:46
+SV-020,Attack,System Vulnerability,OS Detection,192.168.1.20,Nmap,True Positive,2026-07-09 01:00:46
+EA-001,Attack,Exploit Attempt,Reverse Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:46
+EA-002,Attack,Exploit Attempt,Reverse Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:46
+EA-003,Attack,Exploit Attempt,Reverse Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:46
+EA-004,Attack,Exploit Attempt,Reverse Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:46
+EA-005,Attack,Exploit Attempt,Reverse Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:46
+EA-006,Attack,Exploit Attempt,Bind Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:46
+EA-007,Attack,Exploit Attempt,Bind Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:46
+EA-008,Attack,Exploit Attempt,Bind Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:46
+EA-009,Attack,Exploit Attempt,Bind Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:46
+EA-010,Attack,Exploit Attempt,Bind Shell payload,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:46
+EA-011,Attack,Exploit Attempt,Privilege Escalation,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:46
+EA-012,Attack,Exploit Attempt,Privilege Escalation,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:46
+EA-013,Attack,Exploit Attempt,Privilege Escalation,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:46
+EA-014,Attack,Exploit Attempt,Privilege Escalation,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:46
+EA-015,Attack,Exploit Attempt,Privilege Escalation,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:46
+EA-016,Attack,Exploit Attempt,Web App Exploit,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:46
+EA-017,Attack,Exploit Attempt,Web App Exploit,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:46
+EA-018,Attack,Exploit Attempt,Web App Exploit,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:46
+EA-019,Attack,Exploit Attempt,Web App Exploit,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:46
+EA-020,Attack,Exploit Attempt,Web App Exploit,192.168.1.20,Metasploit,True Positive,2026-07-09 01:00:46
+NT-001,Normal,Normal Traffic,Browser Navigation,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:46
+NT-002,Normal,Normal Traffic,Browser Navigation,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:46
+NT-003,Normal,Normal Traffic,Browser Navigation,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:46
+NT-004,Normal,Normal Traffic,Browser Navigation,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:46
+NT-005,Normal,Normal Traffic,Browser Navigation,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:46
+NT-006,Normal,Normal Traffic,SSH Session,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:46
+NT-007,Normal,Normal Traffic,SSH Session,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:46
+NT-008,Normal,Normal Traffic,SSH Session,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:46
+NT-009,Normal,Normal Traffic,SSH Session,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:46
+NT-010,Normal,Normal Traffic,SSH Session,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:47
+NT-011,Normal,Normal Traffic,FTP File Transfer,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:47
+NT-012,Normal,Normal Traffic,FTP File Transfer,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:47
+NT-013,Normal,Normal Traffic,FTP File Transfer,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:47
+NT-014,Normal,Normal Traffic,FTP File Transfer,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:47
+NT-015,Normal,Normal Traffic,FTP File Transfer,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:47
+NT-016,Normal,Normal Traffic,ICMP Ping,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:47
+NT-017,Normal,Normal Traffic,ICMP Ping,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:47
+NT-018,Normal,Normal Traffic,ICMP Ping,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:47
+NT-019,Normal,Normal Traffic,ICMP Ping,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:47
+NT-020,Normal,Normal Traffic,ICMP Ping,192.168.1.20,Legitimate Client,True Negative,2026-07-09 01:00:47

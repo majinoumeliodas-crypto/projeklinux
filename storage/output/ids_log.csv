@@ -1,0 +1,401 @@
+id,experiment_id,timestamp,category,method,tool,src_ip,src_location,dst_ip,target_type,severity,action,src_port,message,mitigation,detection_status,response_time,experiment_status
+1,ID-001,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+2,ID-002,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+3,ID-003,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+4,ID-004,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+5,ID-005,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+6,ID-006,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+7,ID-007,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+8,ID-008,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+9,ID-009,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+10,ID-010,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+11,ID-011,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+12,ID-012,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+13,ID-013,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+14,ID-014,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+15,ID-015,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+16,ID-016,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+17,ID-017,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+18,ID-018,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+19,ID-019,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+20,ID-020,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+21,BF-001,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+22,BF-002,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+23,BF-003,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+24,BF-004,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+25,BF-005,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+26,BF-006,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+27,BF-007,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+28,BF-008,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+29,BF-009,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+30,BF-010,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+31,BF-011,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+32,BF-012,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+33,BF-013,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+34,BF-014,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+35,BF-015,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+36,BF-016,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+37,BF-017,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+38,BF-018,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+39,BF-019,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+40,BF-020,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+41,SV-001,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+42,SV-002,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+43,SV-003,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+44,SV-004,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+45,SV-005,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+46,SV-006,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+47,SV-007,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+48,SV-008,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+49,SV-009,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+50,SV-010,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+51,SV-011,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+52,SV-012,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+53,SV-013,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+54,SV-014,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+55,SV-015,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+56,SV-016,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+57,SV-017,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+58,SV-018,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+59,SV-019,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+60,SV-020,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+61,EA-001,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+62,EA-002,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+63,EA-003,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+64,EA-004,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+65,EA-005,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+66,EA-006,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+67,EA-007,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+68,EA-008,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+69,EA-009,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+70,EA-010,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+71,EA-011,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+72,EA-012,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+73,EA-013,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+74,EA-014,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+75,EA-015,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+76,EA-016,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+77,EA-017,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+78,EA-018,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+79,EA-019,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+80,EA-020,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",True Positive,,COMPLETED
+81,NT-001,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",False Positive,,COMPLETED
+82,NT-002,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",False Positive,,COMPLETED
+83,NT-003,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",False Positive,,COMPLETED
+84,NT-004,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",False Positive,,COMPLETED
+85,NT-005,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",False Positive,,COMPLETED
+86,NT-006,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",False Positive,,COMPLETED
+87,NT-007,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",False Positive,,COMPLETED
+88,NT-008,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",False Positive,,COMPLETED
+89,NT-009,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",False Positive,,COMPLETED
+90,NT-010,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",False Positive,,COMPLETED
+91,NT-011,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",False Positive,,COMPLETED
+92,NT-012,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",False Positive,,COMPLETED
+93,NT-013,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",False Positive,,COMPLETED
+94,NT-014,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",False Positive,,COMPLETED
+95,NT-015,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",False Positive,,COMPLETED
+96,NT-016,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",False Positive,,COMPLETED
+97,NT-017,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",False Positive,,COMPLETED
+98,NT-018,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",False Positive,,COMPLETED
+99,NT-019,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",False Positive,,COMPLETED
+100,NT-020,2026-01-01 12:34:56.123456,Reconnaissance,Nmap Scan,Nmap,192.168.1.100,IDS VM,192.168.1.10,Website,Low,Suspicious,12345,Mock Alert,"- Review Firewall Rules and restrict open ports
+- Adjust IDS/IPS Thresholds to detect scans earlier
+- Patch vulnerable services identified on open ports
+- Implement port knocking or zero-trust network access",False Positive,,COMPLETED

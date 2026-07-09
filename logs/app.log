@@ -1,0 +1,157 @@
+2026-07-02 22:05:24,395 - ids_analyzer - INFO - Starting Snort IDS Analysis Pipeline...
+2026-07-02 22:05:24,422 - ids_analyzer - INFO - Successfully parsed 3 entries from storage/logs_raw/alert
+2026-07-02 22:05:24,434 - ids_analyzer - INFO - Analyzer rules loaded.
+2026-07-02 22:05:24,435 - ids_analyzer - INFO - Loaded 2 scenarios.
+2026-07-02 22:05:24,435 - ids_analyzer - INFO - Intelligence mapping loaded successfully.
+2026-07-02 22:05:24,441 - ids_analyzer - INFO - Running Evaluation...
+2026-07-02 22:05:24,465 - ids_analyzer - INFO - Loaded 2 ground truth scenarios for evaluation.
+2026-07-02 22:05:24,480 - ids_analyzer - INFO - Evaluation complete. Database updated.
+2026-07-02 22:05:24,485 - ids_analyzer - INFO - Generating Reports...
+2026-07-02 22:05:24,729 - ids_analyzer - INFO - Advanced Excel report generated at D:\folderwildan\snort-ids-analyzer\storage\output\ids_research_report.xlsx
+2026-07-02 22:05:26,667 - ids_analyzer - INFO - Pipeline finished successfully.
+2026-07-02 22:10:48,337 - ids_analyzer - INFO - Starting Snort IDS Analysis Pipeline...
+2026-07-02 22:10:48,374 - ids_analyzer - INFO - Successfully parsed 3 entries from storage/logs_raw/alert
+2026-07-02 22:10:48,375 - ids_analyzer - INFO - Analyzer rules loaded.
+2026-07-02 22:10:48,376 - ids_analyzer - INFO - Loaded 2 scenarios.
+2026-07-02 22:10:48,376 - ids_analyzer - INFO - Intelligence mapping loaded successfully.
+2026-07-02 22:10:48,382 - ids_analyzer - INFO - Running Evaluation...
+2026-07-02 22:10:48,408 - ids_analyzer - INFO - Loaded 2 ground truth scenarios for evaluation.
+2026-07-02 22:10:48,421 - ids_analyzer - INFO - Evaluation complete. Database updated.
+2026-07-02 22:10:48,427 - ids_analyzer - INFO - Generating Reports...
+2026-07-02 22:10:48,656 - ids_analyzer - INFO - Advanced Excel report generated at D:\folderwildan\snort-ids-analyzer\storage\output\ids_research_report.xlsx
+2026-07-02 22:10:49,686 - ids_analyzer - INFO - Pipeline finished successfully.
+2026-07-02 22:14:18,523 - ids_analyzer - INFO - Starting Snort IDS Analysis Pipeline...
+2026-07-02 22:14:18,541 - ids_analyzer - INFO - Successfully parsed 3 entries from storage/logs_raw/alert
+2026-07-02 22:14:18,543 - ids_analyzer - INFO - Analyzer rules loaded.
+2026-07-02 22:14:18,543 - ids_analyzer - INFO - Loaded 2 scenarios.
+2026-07-02 22:14:18,544 - ids_analyzer - INFO - Intelligence mapping loaded successfully.
+2026-07-02 22:14:18,548 - ids_analyzer - INFO - Running Evaluation...
+2026-07-02 22:14:18,562 - ids_analyzer - INFO - Loaded 2 ground truth scenarios for evaluation.
+2026-07-02 22:14:18,572 - ids_analyzer - INFO - Evaluation complete. Database updated.
+2026-07-02 22:14:18,577 - ids_analyzer - INFO - Generating Reports...
+2026-07-02 22:14:18,721 - ids_analyzer - INFO - Advanced Excel report generated at D:\folderwildan\snort-ids-analyzer\storage\output\ids_research_report.xlsx
+2026-07-02 22:14:19,545 - ids_analyzer - INFO - Pipeline finished successfully.
+2026-07-02 22:14:30,988 - ids_analyzer - INFO - Starting Snort IDS Analysis Pipeline...
+2026-07-02 22:14:30,994 - ids_analyzer - INFO - Successfully parsed 3 entries from storage/logs_raw/alert
+2026-07-02 22:14:30,994 - ids_analyzer - INFO - Analyzer rules loaded.
+2026-07-02 22:14:30,994 - ids_analyzer - INFO - Loaded 2 scenarios.
+2026-07-02 22:14:30,995 - ids_analyzer - INFO - Intelligence mapping loaded successfully.
+2026-07-02 22:14:30,999 - ids_analyzer - INFO - Running Evaluation...
+2026-07-02 22:14:31,007 - ids_analyzer - INFO - Loaded 2 ground truth scenarios for evaluation.
+2026-07-02 22:14:31,015 - ids_analyzer - INFO - Evaluation complete. Database updated.
+2026-07-02 22:14:31,019 - ids_analyzer - INFO - Generating Reports...
+2026-07-02 22:14:31,116 - ids_analyzer - INFO - Advanced Excel report generated at D:\folderwildan\snort-ids-analyzer\storage\output\ids_research_report.xlsx
+2026-07-02 22:14:31,961 - ids_analyzer - INFO - Pipeline finished successfully.
+2026-07-02 22:21:45,183 - ids_analyzer - INFO - Starting Snort IDS Analysis Pipeline (V2)...
+2026-07-02 22:21:45,226 - ids_analyzer - INFO - Successfully parsed 3 entries from storage/logs_raw/alert
+2026-07-02 22:21:45,240 - ids_analyzer - INFO - Analyzer rules loaded.
+2026-07-02 22:21:45,258 - ids_analyzer - INFO - Loaded 2 scenarios.
+2026-07-02 22:21:45,273 - ids_analyzer - INFO - Intelligence mapping loaded successfully.
+2026-07-02 22:22:07,330 - ids_analyzer - INFO - Starting Snort IDS Analysis Pipeline (V2)...
+2026-07-02 22:22:07,356 - ids_analyzer - INFO - Successfully parsed 3 entries from storage/logs_raw/alert
+2026-07-02 22:22:07,356 - ids_analyzer - INFO - Analyzer rules loaded.
+2026-07-02 22:22:07,357 - ids_analyzer - INFO - Loaded 2 scenarios.
+2026-07-02 22:22:07,357 - ids_analyzer - INFO - Intelligence mapping loaded successfully.
+2026-07-02 22:22:07,374 - ids_analyzer - INFO - Running Evaluation Engine...
+2026-07-02 22:22:07,410 - ids_analyzer - INFO - Loaded 2 ground truth scenarios for evaluation.
+2026-07-02 22:22:07,428 - ids_analyzer - INFO - Evaluation complete. Database updated.
+2026-07-02 22:22:07,435 - ids_analyzer - INFO - Metrics calculated and saved to database.
+2026-07-02 22:22:07,435 - ids_analyzer - INFO - Generating Professional Excel Reports and Charts...
+2026-07-02 22:22:08,939 - ids_analyzer - INFO - Advanced Thesis-Quality Excel report generated at D:\folderwildan\snort-ids-analyzer\storage\output\ids_research_report.xlsx
+2026-07-02 22:22:08,944 - ids_analyzer - INFO - Pipeline finished successfully.
+2026-07-02 22:25:55,855 - ids_analyzer - INFO - Starting Snort IDS Analysis Pipeline (V2)...
+2026-07-02 22:25:55,898 - ids_analyzer - INFO - Successfully parsed 3 entries from storage/logs_raw/alert
+2026-07-02 22:25:55,906 - ids_analyzer - INFO - Analyzer rules loaded.
+2026-07-02 22:25:55,916 - ids_analyzer - INFO - Loaded 2 scenarios.
+2026-07-02 22:25:55,916 - ids_analyzer - INFO - Intelligence mapping loaded successfully.
+2026-07-02 22:25:55,929 - ids_analyzer - INFO - Running Evaluation Engine...
+2026-07-02 22:25:55,953 - ids_analyzer - INFO - Loaded 2 ground truth scenarios for evaluation.
+2026-07-02 22:25:55,968 - ids_analyzer - INFO - Evaluation complete. Database updated.
+2026-07-02 22:25:55,975 - ids_analyzer - INFO - Metrics calculated and saved to database.
+2026-07-02 22:25:55,975 - ids_analyzer - INFO - Generating Professional Excel Reports and Charts...
+2026-07-02 22:25:57,616 - ids_analyzer - INFO - Advanced Thesis-Quality Excel report generated at D:\folderwildan\snort-ids-analyzer\storage\output\ids_research_report.xlsx
+2026-07-02 22:25:57,622 - ids_analyzer - INFO - Pipeline finished successfully.
+2026-07-02 22:43:13,053 - ids_analyzer - INFO - Starting Snort IDS Analysis Pipeline (V2)...
+2026-07-02 22:43:13,087 - ids_analyzer - INFO - Successfully parsed 0 entries from storage/logs_raw/alert
+2026-07-02 22:43:13,087 - ids_analyzer - INFO - Running Evaluation Engine...
+2026-07-02 22:43:13,106 - ids_analyzer - INFO - Loaded 10 ground truth scenarios for evaluation.
+2026-07-02 22:43:13,108 - ids_analyzer - WARNING - No analyzed logs found for evaluation.
+2026-07-02 22:43:13,113 - ids_analyzer - INFO - Metrics calculated and saved to database.
+2026-07-02 22:43:13,113 - ids_analyzer - INFO - Generating Professional Excel Reports and Charts...
+2026-07-02 22:43:13,116 - ids_analyzer - WARNING - No data to generate Excel.
+2026-07-02 22:43:13,119 - ids_analyzer - INFO - Pipeline finished successfully.
+2026-07-02 22:43:58,266 - ids_analyzer - INFO - Starting Snort IDS Analysis Pipeline (V2)...
+2026-07-02 22:43:58,293 - ids_analyzer - INFO - Successfully parsed 10 entries from storage/logs_raw/alert
+2026-07-02 22:43:58,294 - ids_analyzer - INFO - Analyzer rules loaded.
+2026-07-02 22:43:58,295 - ids_analyzer - INFO - Loaded 10 scenarios.
+2026-07-02 22:43:58,295 - ids_analyzer - INFO - Intelligence mapping loaded successfully.
+2026-07-02 22:43:58,316 - ids_analyzer - INFO - Running Evaluation Engine...
+2026-07-02 22:43:58,329 - ids_analyzer - INFO - Loaded 10 ground truth scenarios for evaluation.
+2026-07-02 22:43:58,346 - ids_analyzer - INFO - Evaluation complete. Database updated.
+2026-07-02 22:43:58,353 - ids_analyzer - INFO - Metrics calculated and saved to database.
+2026-07-02 22:43:58,353 - ids_analyzer - INFO - Generating Professional Excel Reports and Charts...
+2026-07-02 22:44:00,096 - ids_analyzer - INFO - Advanced Thesis-Quality Excel report generated at D:\folderwildan\snort-ids-analyzer\storage\output\ids_research_report.xlsx
+2026-07-02 22:44:00,102 - ids_analyzer - INFO - Pipeline finished successfully.
+2026-07-02 22:44:28,891 - ids_analyzer - INFO - Starting Snort IDS Analysis Pipeline (V2)...
+2026-07-02 22:44:28,925 - ids_analyzer - INFO - Successfully parsed 10 entries from storage/logs_raw/alert
+2026-07-02 22:44:28,926 - ids_analyzer - INFO - Analyzer rules loaded.
+2026-07-02 22:44:28,926 - ids_analyzer - INFO - Loaded 10 scenarios.
+2026-07-02 22:44:28,927 - ids_analyzer - INFO - Intelligence mapping loaded successfully.
+2026-07-02 22:44:28,950 - ids_analyzer - INFO - Running Evaluation Engine...
+2026-07-02 22:44:28,972 - ids_analyzer - INFO - Loaded 10 ground truth scenarios for evaluation.
+2026-07-02 22:44:28,995 - ids_analyzer - INFO - Evaluation complete. Database updated.
+2026-07-02 22:44:29,000 - ids_analyzer - INFO - Metrics calculated and saved to database.
+2026-07-02 22:44:29,000 - ids_analyzer - INFO - Generating Professional Excel Reports and Charts...
+2026-07-02 22:44:30,491 - ids_analyzer - INFO - Advanced Thesis-Quality Excel report generated at D:\folderwildan\snort-ids-analyzer\storage\output\ids_research_report.xlsx
+2026-07-02 22:44:30,497 - ids_analyzer - INFO - Pipeline finished successfully.
+2026-07-02 22:44:59,578 - ids_analyzer - INFO - Starting Snort IDS Analysis Pipeline (V2)...
+2026-07-02 22:44:59,597 - ids_analyzer - INFO - Successfully parsed 10 entries from storage/logs_raw/alert
+2026-07-02 22:44:59,598 - ids_analyzer - INFO - Analyzer rules loaded.
+2026-07-02 22:44:59,600 - ids_analyzer - INFO - Loaded 10 scenarios.
+2026-07-02 22:44:59,601 - ids_analyzer - INFO - Intelligence mapping loaded successfully.
+2026-07-02 22:44:59,629 - ids_analyzer - INFO - Running Evaluation Engine...
+2026-07-02 22:44:59,635 - ids_analyzer - INFO - Loaded 10 ground truth scenarios for evaluation.
+2026-07-02 22:44:59,657 - ids_analyzer - INFO - Evaluation complete. Database updated.
+2026-07-02 22:44:59,660 - ids_analyzer - INFO - Metrics calculated and saved to database.
+2026-07-02 22:44:59,661 - ids_analyzer - INFO - Generating Professional Excel Reports and Charts...
+2026-07-02 22:45:00,939 - ids_analyzer - INFO - Advanced Thesis-Quality Excel report generated at D:\folderwildan\snort-ids-analyzer\storage\output\ids_research_report.xlsx
+2026-07-02 22:45:00,944 - ids_analyzer - INFO - Pipeline finished successfully.
+2026-07-02 22:48:44,831 - ids_analyzer - INFO - Starting Snort IDS Analysis Pipeline (V2)...
+2026-07-02 22:48:44,847 - ids_analyzer - INFO - Successfully parsed 10 entries from storage/logs_raw/alert
+2026-07-02 22:48:44,848 - ids_analyzer - INFO - Analyzer rules loaded.
+2026-07-02 22:48:44,848 - ids_analyzer - INFO - Loaded 10 scenarios.
+2026-07-02 22:48:44,848 - ids_analyzer - INFO - Intelligence mapping loaded successfully.
+2026-07-02 22:48:44,876 - ids_analyzer - INFO - Running Evaluation Engine...
+2026-07-02 22:48:44,881 - ids_analyzer - INFO - Loaded 10 ground truth scenarios for evaluation.
+2026-07-02 22:48:44,891 - ids_analyzer - INFO - Evaluation complete. Database updated.
+2026-07-02 22:48:44,894 - ids_analyzer - INFO - Metrics calculated and saved to database.
+2026-07-02 22:48:44,894 - ids_analyzer - INFO - Generating Professional Excel Reports and Charts...
+2026-07-02 22:48:46,237 - ids_analyzer - INFO - Advanced Thesis-Quality Excel report generated at D:\folderwildan\snort-ids-analyzer\storage\output\ids_research_report.xlsx
+2026-07-02 22:48:46,241 - ids_analyzer - INFO - Pipeline finished successfully.
+2026-07-02 22:49:04,036 - ids_analyzer - INFO - Starting Snort IDS Analysis Pipeline (V2)...
+2026-07-02 22:49:04,051 - ids_analyzer - INFO - Successfully parsed 7 entries from storage/logs_raw/alert
+2026-07-02 22:49:04,052 - ids_analyzer - INFO - Analyzer rules loaded.
+2026-07-02 22:49:04,053 - ids_analyzer - INFO - Loaded 10 scenarios.
+2026-07-02 22:49:04,053 - ids_analyzer - INFO - Intelligence mapping loaded successfully.
+2026-07-02 22:49:04,072 - ids_analyzer - INFO - Running Evaluation Engine...
+2026-07-02 22:49:04,078 - ids_analyzer - INFO - Loaded 10 ground truth scenarios for evaluation.
+2026-07-02 22:49:04,088 - ids_analyzer - INFO - Evaluation complete. Database updated.
+2026-07-02 22:49:04,091 - ids_analyzer - INFO - Metrics calculated and saved to database.
+2026-07-02 22:49:04,092 - ids_analyzer - INFO - Generating Professional Excel Reports and Charts...
+2026-07-02 22:49:05,417 - ids_analyzer - INFO - Advanced Thesis-Quality Excel report generated at D:\folderwildan\snort-ids-analyzer\storage\output\ids_research_report.xlsx
+2026-07-02 22:49:05,421 - ids_analyzer - INFO - Pipeline finished successfully.
+2026-07-02 22:49:14,835 - ids_analyzer - INFO - Starting Snort IDS Analysis Pipeline (V2)...
+2026-07-02 22:49:14,853 - ids_analyzer - INFO - Successfully parsed 0 entries from storage/logs_raw/alert
+2026-07-02 22:49:14,853 - ids_analyzer - WARNING - No alerts found in the log file.
+2026-07-02 22:50:01,693 - ids_analyzer - INFO - Starting Snort IDS Analysis Pipeline (V2)...
+2026-07-02 22:50:01,709 - ids_analyzer - INFO - Successfully parsed 10 entries from storage/logs_raw/alert
+2026-07-02 22:50:01,711 - ids_analyzer - INFO - Analyzer rules loaded.
+2026-07-02 22:50:01,711 - ids_analyzer - INFO - Loaded 10 scenarios.
+2026-07-02 22:50:01,712 - ids_analyzer - INFO - Intelligence mapping loaded successfully.
+2026-07-02 22:50:01,743 - ids_analyzer - INFO - Running Evaluation Engine...
+2026-07-02 22:50:01,751 - ids_analyzer - INFO - Loaded 10 ground truth scenarios for evaluation.
+2026-07-02 22:50:01,762 - ids_analyzer - INFO - Evaluation complete. Database updated.
+2026-07-02 22:50:01,769 - ids_analyzer - INFO - Metrics calculated and saved to database.
+2026-07-02 22:50:01,769 - ids_analyzer - INFO - Generating Professional Excel Reports and Charts...
+2026-07-02 22:50:03,256 - ids_analyzer - INFO - Advanced Thesis-Quality Excel report generated at D:\folderwildan\snort-ids-analyzer\storage\output\ids_research_report.xlsx
+2026-07-02 22:50:03,261 - ids_analyzer - INFO - Pipeline finished successfully.

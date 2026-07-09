@@ -1,0 +1,10 @@
+07/02-10:00:01.123456  [**] [1:1000001:1] NMAP TCP Scan Detected [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.56.10:52341 -> 192.168.56.20:80
+07/02-10:01:15.223456  [**] [1:1000002:1] SQL Injection Attempt [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 192.168.56.10:42111 -> 192.168.56.20:80
+07/02-10:02:40.323456  [**] [1:1000003:1] Cross Site Scripting Attempt [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 192.168.56.10:41222 -> 192.168.56.20:80
+07/02-10:03:50.423456  [**] [1:1000004:1] SSH Brute Force Attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 192.168.56.10:60231 -> 192.168.56.20:22
+07/02-10:05:10.523456  [**] [1:1000005:1] TCP SYN Flood Detected [**] [Classification: Attempted Denial of Service] [Priority: 1] {TCP} 192.168.56.10:50001 -> 192.168.56.20:80
+07/02-10:06:11.623456  [**] [1:1000006:1] FTP Anonymous Login Attempt [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.56.10:45000 -> 192.168.56.20:21
+07/02-10:07:20.723456  [**] [1:1000007:1] DNS Zone Transfer Attempt [**] [Classification: Attempted Information Leak] [Priority: 2] {UDP} 192.168.56.10:55000 -> 192.168.56.20:53
+07/02-10:08:30.823456  [**] [1:1000008:1] Directory Traversal Attempt [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 192.168.56.10:48000 -> 192.168.56.20:80
+07/02-10:09:40.923456  [**] [1:1000009:1] ICMP Ping Sweep Detected [**] [Classification: Attempted Information Leak] [Priority: 3] {ICMP} 192.168.56.10 -> 192.168.56.20
+07/02-10:10:50.123456  [**] [1:1000010:1] HTTP Login Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 192.168.56.10:53000 -> 192.168.56.20:80

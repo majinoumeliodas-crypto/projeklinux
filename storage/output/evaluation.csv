@@ -1,0 +1,16 @@
+Metric,Value
+Total Alerts,100.0
+True Positives (TP),80.0
+False Positives (FP),20.0
+True Negatives (TN),0.0
+False Negatives (FN),0.0
+Accuracy,0.8
+Precision,0.8
+Recall,1.0
+Specificity,0.0
+F1 Score,0.888888888888889
+False Positive Rate (FPR),1.0
+False Negative Rate (FNR),0.0
+Detection Rate,1.0
+Average Response Time,0.0
+Success Rate,1.0

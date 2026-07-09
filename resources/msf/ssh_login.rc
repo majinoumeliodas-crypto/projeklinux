@@ -1,0 +1,13 @@
+# ssh_login.rc
+# Metasploit Resource File: SSH Login Brute Force / Credential Test
+# Target IP dibaca dari environment variable RHOSTS yang di-set sebelum msfconsole.
+
+use auxiliary/scanner/ssh/ssh_login
+set RHOSTS $RHOSTS
+set RPORT 22
+set USERNAME root
+set PASSWORD toor
+set VERBOSE false
+set STOP_ON_SUCCESS true
+run
+exit

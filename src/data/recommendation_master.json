@@ -1,0 +1,72 @@
+[
+  {
+    "Category": "Reconnaissance",
+    "Method": "Nmap Scan",
+    "Severity": "Low",
+    "Target_Type": "Service",
+    "Recommendations": ["Enable firewall rules to block unsolicited scanning", "Disable unused network services"]
+  },
+  {
+    "Category": "Web Attack",
+    "Method": "SQL Injection",
+    "Severity": "High",
+    "Target_Type": "Website",
+    "Recommendations": ["Use Prepared Statements/Parameterized Queries", "Validate and sanitize all user input", "Deploy a Web Application Firewall (WAF)"]
+  },
+  {
+    "Category": "Web Attack",
+    "Method": "Cross Site Scripting",
+    "Severity": "Medium",
+    "Target_Type": "Website",
+    "Recommendations": ["Implement Content Security Policy (CSP)", "Encode HTML output", "Sanitize all input data"]
+  },
+  {
+    "Category": "Brute Force",
+    "Method": "SSH Brute Force",
+    "Severity": "High",
+    "Target_Type": "Service",
+    "Recommendations": ["Enable Fail2Ban or similar IPS tool", "Enforce strong passwords and SSH Key authentication", "Change default SSH port if applicable"]
+  },
+  {
+    "Category": "DoS",
+    "Method": "TCP SYN Flood",
+    "Severity": "Critical",
+    "Target_Type": "Website",
+    "Recommendations": ["Enable TCP SYN Cookies in the kernel", "Implement rate limiting on the edge firewall"]
+  },
+  {
+    "Category": "Reconnaissance",
+    "Method": "FTP Login",
+    "Severity": "Low",
+    "Target_Type": "Service",
+    "Recommendations": ["Disable Anonymous FTP login", "Enforce TLS for FTP (FTPS)"]
+  },
+  {
+    "Category": "Reconnaissance",
+    "Method": "DNS Zone Transfer",
+    "Severity": "Medium",
+    "Target_Type": "Service",
+    "Recommendations": ["Restrict AXFR requests only to trusted secondary DNS servers", "Implement TSIG for zone transfers"]
+  },
+  {
+    "Category": "Web Attack",
+    "Method": "Directory Traversal",
+    "Severity": "High",
+    "Target_Type": "Website",
+    "Recommendations": ["Validate all file path inputs", "Run web server with restricted permissions (chroot jail)"]
+  },
+  {
+    "Category": "Reconnaissance",
+    "Method": "Ping Sweep",
+    "Severity": "Low",
+    "Target_Type": "Network",
+    "Recommendations": ["Block ICMP echo requests from external networks if not necessary"]
+  },
+  {
+    "Category": "Brute Force",
+    "Method": "HTTP Brute Force",
+    "Severity": "High",
+    "Target_Type": "Authentication",
+    "Recommendations": ["Enable account lockout after X failed attempts", "Implement CAPTCHA", "Enforce Multi-Factor Authentication (MFA)"]
+  }
+]
